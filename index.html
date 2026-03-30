@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Free Online Tools</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+font-size:30px;
+font-weight:bold;
+}
+
+.search{
+text-align:center;
+margin:20px;
+}
+
+input{
+padding:10px;
+width:60%;
+max-width:400px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+background:#334155;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+100 Free Online Tools
+
+</header>
+
+<div class="search">
+
+<input type="text" id="search" placeholder="Search tools..." onkeyup="searchTool()">
+
+</div>
+
+<div class="container">
+
+<div class="grid" id="tools">
+
+<div class="card">Age Calculator</div>
+<div class="card">BMI Calculator</div>
+<div class="card">Loan Calculator</div>
+<div class="card">EMI Calculator</div>
+<div class="card">Profit Calculator</div>
+<div class="card">ROI Calculator</div>
+<div class="card">GST Calculator</div>
+<div class="card">Discount Calculator</div>
+<div class="card">Percentage Calculator</div>
+
+<div class="card">Password Generator</div>
+<div class="card">QR Code Generator</div>
+<div class="card">Random Name Generator</div>
+<div class="card">Username Generator</div>
+<div class="card">Color Picker</div>
+<div class="card">Word Counter</div>
+<div class="card">Text Case Converter</div>
+
+<div class="card">YouTube Title Generator</div>
+<div class="card">Hashtag Generator</div>
+<div class="card">Caption Generator</div>
+
+<div class="card">Water Intake Calculator</div>
+<div class="card">Calories Calculator</div>
+
+<div class="card">GPA Calculator</div>
+<div class="card">Study Timer</div>
+
+<div class="card">Break Even Calculator</div>
+<div class="card">Sales Commission Calculator</div>
+
+<div class="card">Currency Converter</div>
+<div class="card">Unit Converter</div>
+
+<div class="card">Image Resizer</div>
+<div class="card">Image Compressor</div>
+
+<div class="card">URL Shortener</div>
+
+<div class="card">IP Checker</div>
+
+<div class="card">Meeting Cost Calculator</div>
+
+<div class="card">Tip Calculator</div>
+
+<div class="card">Savings Calculator</div>
+
+<div class="card">Mortgage Calculator</div>
+
+<div class="card">Retirement Calculator</div>
+
+<div class="card">Temperature Converter</div>
+
+<div class="card">Weight Converter</div>
+
+<div class="card">Binary Converter</div>
+
+<div class="card">Base64 Encoder</div>
+
+<div class="card">Base64 Decoder</div>
+
+<div class="card">HTML Encoder</div>
+
+<div class="card">HTML Decoder</div>
+
+</div>
+
+</div>
+
+<script>
+
+function searchTool(){
+
+let input=document.getElementById("search").value.toLowerCase()
+
+let cards=document.querySelectorAll(".card")
+
+cards.forEach(function(card){
+
+let text=card.innerText.toLowerCase()
+
+card.style.display=text.includes(input)?"block":"none"
+
+})
+
+}
+
+</script>
+
+</body>
+
+</html>
